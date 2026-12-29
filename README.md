@@ -211,7 +211,7 @@ tests/            correctness tests (run in CI)
 
 ```bibtex
 @software{qkpt2026,
-  author = {Mahnoori, Aman},
+  author = {mhatre, asmi},
   title  = {Quantum Kernel Learning for Detecting Phase Transitions in Statistical and Quantum Spin Systems},
   year   = {2026},
   url    = {https://github.com/A669-TECH/quantum-kernel-phase-transitions}
